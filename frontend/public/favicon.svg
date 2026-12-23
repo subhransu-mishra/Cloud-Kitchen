@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#681C2B" stroke="#D9A441" stroke-width="3" />
+  <text
+    x="50%"
+    y="54%"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    font-family="Georgia, serif"
+    font-size="24"
+    font-weight="600"
+    fill="#FFF6E9"
+    letter-spacing="1"
+  >
+    KH
+  </text>
+</svg>
